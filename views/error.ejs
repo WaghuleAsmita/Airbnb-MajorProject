@@ -1,0 +1,10 @@
+<% layout("/layouts/boilerplate.ejs") %>
+
+<div class="row mt-3">
+    <div class="alert alert-danger col-6 offset-3" role="alert">
+        <!-- A simple danger alert—check it out! -->
+        <!-- <svg class="bi flex-shrink-0 me-2" role="img" aria-label="Danger:"><use xlink:href="#exclamation-triangle-fill"/></svg> -->
+        <h3 class="alert-heading"> <%= err.message %></h3>
+         <!--  err.stack = trace -->
+    </div>
+</div>

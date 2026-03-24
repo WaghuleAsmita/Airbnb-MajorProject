@@ -1,0 +1,56 @@
+<% layout("/layouts/boilerplate.ejs") %>
+<body>
+
+<div class="row mt-3">
+    <div class="col-8 offset-2">  
+
+        <h3>Create a New Listing</h3> 
+
+        <!-- novalidate important -->
+        <form method="POST" action="/listings" novalidate class="needs-validation" enctype="multipart/form-data"> 
+
+        <!-- form-control class is important due to these block go next line -->
+        <div class="mb-3"> <!--  maring-3 -->
+            <label for="title" class="form-label">Title</label>
+            <input name="listing[title]" placeholder="Add a title" type="text" class="form-control" required>
+            <div class="valid-feedback"> Title Looks Good! </div>
+        </div>
+
+        <div class="mb-3">
+            <label for="description" class="form-label">Description</label>
+            <textarea name="listing[description]" class="form-control" required></textarea>
+            <div class="invalid-feedback">Please Enter a short description</div>
+        </div>
+
+        <div class="mb-3">
+            <label for="image" class="form-label">Upload Image</label>
+            <input name="listing[image]" type="file" class="form-control" required>
+        </div>
+
+
+        <div class="row">
+            <div class="mb-3 col-md-4">
+                <label for="price" class="form-label">Price</label>
+                <input name="listing[price]" placeholder="1200" type="number" class="form-control" required>
+                <div class="invalid-feedback">Please Enter Price</div>
+            </div>
+
+            <div class="mb-3 col-md-8">
+                <label for="country" class="form-label">Country</label>
+                <input name="listing[country]" placeholder="India" type="text" class="form-control" required>
+                <div class="invalid-feedback">Please Enter Country Name</div>
+            </div>
+        </div>    
+ 
+        <div class="mb-3">
+            <label for="location" class="form-label">Location</label>
+            <input name="listing[location]" placeholder="Pune,Maharastra" type="text" class="form-control" required>
+           <div class="invalid-feedback">Please Enter Proper Location</div>
+        </div>
+        
+        <button class="btn btn-dark add-btn">Add</button>
+      </form>
+      <br><br>
+    </div>
+</div>    
+</body>
